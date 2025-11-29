@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en">
+head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frances Louise Joseph | Process Improvement Specialist</title>
+  <style>
+    :root {
+      --bg: #050712;
+      --bg-alt: #0d1020;
+      --card: #14172a;
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.15);
+      --text-main: #f9fafb;
+      --text-muted: #9ca3af;
+      --border-subtle: #1f2937;
+      --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.5);
+      --radius-lg: 18px;
+      --radius-xl: 26px;
+      --transition-fast: 0.2s ease;
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, #111827 0, #020617 55%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      min-height: 100vh;
+      color: var(--text-main);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(to bottom, rgba(2,6,23,0.95), rgba(2,6,23,0.2));
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+    }
+
+    .brand-logo {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #facc15, #f97316 40%, #4f46e5 80%);
+      box-shadow: 0 0 18px rgba(250, 204, 21, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-text span:first-child {
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      color: #e5e7eb;
+    }
+
+    .brand-text span:last-child {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      font-size: 0.85rem;
+    }
+
+    .nav-links a {
+      padding: 0.4rem 0.6rem;
+      border-radius: 999px;
+      color: var(--text-muted);
+      border: 1px solid transparent;
+      transition: var(--transition-fast);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-main);
+      border-color: rgba(156, 163, 175, 0.3);
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    .nav-cta {
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(to right, #4f46e5, #6366f1);
+      color: #f9fafb;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.4);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 40px rgba(79, 70, 229, 0.6);
+    }
+
+    .nav-toggle {
+      display: none;
+      cursor: pointer;
+      padding: 0.4rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: #e5e7eb;
+      margin: 3px 0;
+      border-radius: 999px;
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        right: 1.5rem;
+        top: 3.2rem;
+        flex-direction: column;
+        background: #020617;
+        border-radius: 18px;
+        border: 1px solid rgba(148, 163, 184, 0.3);
+        padding: 0.7rem;
+        box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+      }
+      .nav-links.show {
+        display: flex;
+      }
+      .nav-cta {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+      }
+      .nav-toggle {
+        display: block;
+      }
+    }
+
+    section {
+      padding: 3.5rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 1.8rem;
+    }
+
+    .section-kicker {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      letter-spacing: 0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 32rem;
+      margin-top: 0.3rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3rem 0 1.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.6fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.25rem 0.6rem 0.25rem 0.25rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      font-size: 0.75rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #22c55e, #16a34a 40%, #4f46e5 90%);
+      box-shadow: 0 0 12px rgba(22, 163, 74, 0.75);
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 4vw, 2.8rem);
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-title span {
+      background: linear-gradient(to right, #e5e7eb, #a5b4fc);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 32rem;
+      margin-bottom: 1.3rem;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .pill {
+      font-size: 0.75rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      color: #e5e7eb;
+      background: rgba(15, 23, 42, 0.9);
+    }
+
+    .pill-strong {
+      background: var(--accent-soft);
+      border-color: rgba(129, 140, 248, 0.9);
+      color: #c7d2fe;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .btn-primary {
+      background: linear-gradient(to right, #4f46e5, #6366f1);
+      color: #f9fafb;
+      box-shadow: 0 16px 40px rgba(79, 70, 229, 0.65);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 22px 55px rgba(79, 70, 229, 0.85);
+    }
+
+    .btn-ghost {
+      background: rgba(15, 23, 42, 0.9);
+      border-color: rgba(148, 163, 184, 0.6);
+      color: var(--text-muted);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(30, 64, 175, 0.25);
+      color: #e5e7eb;
+    }
+
+    .btn-icon {
+      font-size: 1rem;
+    }
+
+    .hero-card {
+      border-radius: var(--radius-xl);
+      background: radial-gradient(circle at top, rgba(56,189,248,0.12), transparent 45%), #020617;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      padding: 1.3rem 1.3rem 1.1rem;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .hero-avatar {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .hero-avatar-circle {
+      width: 46px;
+      height: 46px;
+      border-radius: 999px;
+      border: 2px solid rgba(209, 213, 219, 0.7);
+      background: radial-gradient(circle at top, #f9fafb, #9ca3af 55%, #111827 80%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      color: #111827;
+      font-size: 1.05rem;
+    }
+
+    .hero-avatar-text span:first-child {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .hero-avatar-text span:last-child {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .hero-status-pill {
+      font-size: 0.7rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.7);
+      color: #bbf7d0;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.7rem;
+      font-size: 0.75rem;
+    }
+
+    .metric {
+      padding: 0.65rem 0.6rem;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+    }
+
+    .metric-label {
+      color: var(--text-muted);
+      margin-bottom: 0.15rem;
+    }
+
+    .metric-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+    }
+
+    .hero-note {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px dashed rgba(148, 163, 184, 0.5);
+      padding: 0.7rem 0.7rem;
+    }
+
+    .hero-note strong {
+      color: #e5e7eb;
+    }
+
+    /* Quote / philosophy */
+    .philosophy {
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+      border-radius: 14px;
+      border: 1px solid rgba(129, 140, 248, 0.7);
+      background: rgba(15, 23, 42, 0.95);
+      font-size: 0.8rem;
+      color: #e5e7eb;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .philosophy::before {
+      content: "“";
+      position: absolute;
+      font-size: 3rem;
+      color: rgba(129, 140, 248, 0.2);
+      top: -1.4rem;
+      left: 0.2rem;
+    }
+
+    .philosophy small {
+      display: block;
+      margin-top: 0.4rem;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.6rem;
+    }
+
+    @media (max-width: 900px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: 1.2rem 1.3rem;
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.6);
+    }
+
+    .card-title {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card-subtitle {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .list-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+    }
+
+    .chip {
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: #e5e7eb;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .skill {
+      padding: 0.7rem 0.8rem;
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      background: rgba(15, 23, 42, 0.96);
+      font-size: 0.8rem;
+    }
+
+    .skill h4 {
+      font-size: 0.85rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .skill p {
+      color: var(--text-muted);
+      font-size: 0.78rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    @media (max-width: 900px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .project {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      padding: 1rem;
+      background: radial-gradient(circle at top left, rgba(129,140,248,0.2), rgba(15,23,42,1));
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .project:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.9);
+      border-color: rgba(129, 140, 248, 1);
+    }
+
+    .project-label {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .project-title {
+      font-size: 0.95rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .project-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .project-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.7rem;
+      color: #cbd5f5;
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 0.3rem;
+      flex-wrap: wrap;
+    }
+
+    .project-tag {
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+    }
+
+    /* Projects upload area */
+    .projects-upload {
+      margin-top: 2.3rem;
+      padding: 1.1rem 1.3rem;
+      border-radius: var(--radius-lg);
+      border: 1px dashed rgba(148, 163, 184, 0.7);
+      background: rgba(15, 23, 42, 0.9);
+      box-shadow: 0 14px 35px rgba(15, 23, 42, 0.7);
+      font-size: 0.85rem;
+    }
+
+    .projects-upload h3 {
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .projects-upload p {
+      color: var(--text-muted);
+      margin-bottom: 0.8rem;
+    }
+
+    .upload-area {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      background: rgba(15, 23, 42, 0.96);
+      cursor: pointer;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .upload-area span {
+      color: #e5e7eb;
+    }
+
+    .upload-area small {
+      color: var(--text-muted);
+      font-size: 0.72rem;
+    }
+
+    .upload-area input[type="file"] {
+      display: none;
+    }
+
+    .file-list {
+      list-style: none;
+      margin-top: 0.4rem;
+      display: grid;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .file-list li {
+      padding: 0.3rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .file-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #6366f1;
+    }
+
+    .file-size {
+      font-size: 0.7rem;
+      color: #9ca3af;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .testimonials {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .quote {
+      position: relative;
+      padding-left: 1.2rem;
+      border-left: 3px solid rgba(129, 140, 248, 0.7);
+      font-size: 0.85rem;
+      color: #e5e7eb;
+      margin-bottom: 0.4rem;
+    }
+
+    .quote::before {
+      content: "“";
+      position: absolute;
+      left: -0.3rem;
+      top: -0.6rem;
+      font-size: 2rem;
+      color: rgba(129, 140, 248, 0.5);
+    }
+
+    .quote-author {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .timeline {
+      border-left: 1px solid rgba(55, 65, 81, 0.9);
+      padding-left: 1rem;
+      margin-top: 0.7rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.1rem;
+      padding-left: 0.4rem;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -1.05rem;
+      top: 0.25rem;
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      border: 2px solid #4f46e5;
+      background: #020617;
+    }
+
+    .timeline-role {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .timeline-meta {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .timeline-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 1.6rem;
+    }
+
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-card {
+      background: var(--card);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-subtle);
+      padding: 1.3rem 1.4rem;
+      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.8);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .contact-card strong {
+      color: #e5e7eb;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin-top: 0.75rem;
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .contact-list li span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .contact-email {
+      font-size: 0.88rem;
+      color: #e5e7eb;
+    }
+
+    .contact-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      font-size: 0.78rem;
+    }
+
+    .field label {
+      color: var(--text-muted);
+    }
+
+    .field input,
+    .field textarea {
+      padding: 0.55rem 0.6rem;
+      border-radius: 10px;
+      border: 1px solid rgba(75, 85, 99, 0.9);
+      background: rgba(15, 23, 42, 0.96);
+      color: #e5e7eb;
+      font-size: 0.82rem;
+      font-family: inherit;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: #6366f1;
+      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.6);
+    }
+
+    .field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    footer {
+      padding: 1.5rem 0 2.2rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 0.7rem;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .to-top {
+      position: fixed;
+      bottom: 1.6rem;
+      right: 1.6rem;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: rgba(15, 23, 42, 0.96);
+      color: #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 12px 25px rgba(15, 23, 42, 0.9);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity var(--transition-fast), transform var(--transition-fast);
+      z-index: 30;
+    }
+
+    .to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- Header -->
+    <header>
+      <div class="container nav">
+        <div class="brand">
+          <div class="brand-logo">FJ</div>
+          <div class="brand-text">
+            <span>FRANCES LOUISE JOSEPH</span>
+            <span>Process Improvement Specialist · People-first Change</span>
+          </div>
+        </div>
+
+        <nav>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#skills">Strengths</a>
+            <a href="#projects">Improvements & Projects</a>
+            <a href="#testimonials">Feedback</a>
+            <a href="#experience">Experience</a>
+            <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">
+              Explore process improvements
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-tag">
+              <div class="hero-dot"></div>
+              <span>Process Improvement · People-first Change · EMBA & Analytics</span>
+            </div>
+            <h1 class="hero-title">
+              I design <span>meaningful improvements</span> that work in real life — for numbers <em>and</em> for people.
+            </h1>
+            <p class="hero-subtitle">
+              I’m a Process Improvement Specialist who builds tools, dashboards, and workflows that make daily work easier,
+              clearer, and more humane. My approach is simple: respect the people in the trenches, involve them in the change,
+              and use data to guide decisions — not to forget the humans behind the metrics.
+            </p>
+
+            <div class="hero-highlights">
+              <span class="pill pill-strong">People-first process improvement</span>
+              <span class="pill">Dashboards, Excel & macros</span>
+              <span class="pill">EMBA student · Data Analytics learner</span>
+            </div>
+
+            <div class="hero-actions">
+              <button class="btn btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'});">
+                See my improvement projects
+                <span class="btn-icon">↘</span>
+              </button>
+              <button class="btn btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">
+                Discuss a process challenge
+              </button>
+            </div>
+          </div>
+
+          <aside>
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <div class="hero-avatar">
+                  <div class="hero-avatar-circle">FJ</div>
+                  <div class="hero-avatar-text">
+                    <span>Frances Louise Joseph</span>
+                    <span>Process Improvement · Training · EMBA & Analytics</span>
+                  </div>
+                </div>
+                <div class="hero-status-pill">
+                  <span class="hero-status-dot"></span>
+                  Open to improvement-focused roles
+                </div>
+              </div>
+
+              <div class="hero-metrics">
+                <div class="metric">
+                  <div class="metric-label">Focus</div>
+                  <div class="metric-value">Meaningful change</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Lens</div>
+                  <div class="metric-value">People + data</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Strength</div>
+                  <div class="metric-value">Practical tools</div>
+                </div>
+              </div>
+
+              <div class="hero-note">
+                <strong>How I work:</strong> I break down problems, design simple tools and workflows, and make sure
+                the people closest to the work are heard and supported. Improvements must make sense on a spreadsheet,
+                but they must also feel fair and doable for the people doing the job every day.
+              </div>
+
+              <div class="philosophy">
+                Oftentimes, we focus on numbers, but we forget the people working in the trenches.
+                No matter how powerful your idea is, if the people affected are not on board, it becomes useless.
+                <small>— My change philosophy</small>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">About me</div>
+            <h2 class="section-title">Process improvement with a human heartbeat</h2>
+            <p class="section-subtitle">
+              I combine frontline experience, operational thinking, and a people-first mindset to design improvements that
+              actually stick — not just look good in a slide deck.
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h3 class="card-title">Who I am in your organization</h3>
+              <p class="card-subtitle">
+                A bridge between data, processes, and the people doing the work.
+              </p>
+              <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0.7rem;">
+                I’ve spent years close to operations — supervising teams, creating dashboards, coaching associates,
+                and building small but powerful tools that remove friction from daily work. I understand how it feels to be
+                the person scanning, loading, serving customers, or learning a new process, and I carry that empathy into every
+                improvement I design.
+              </p>
+              <p style="font-size:0.9rem; color:var(--text-muted);">
+                I’m also pursuing an Executive MBA and learning Data Analytics, which helps me connect the bigger business goals
+                with the reality on the floor. My sweet spot is turning chaos into clarity — in a way that respects both
+                performance targets and human limits.
+              </p>
+            </div>
+
+            <div class="card">
+              <h3 class="card-title">My change philosophy</h3>
+              <p class="card-subtitle">Improvements are only real if people can live with them.</p>
+              <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:0.7rem;">
+                Change initiatives fail when they are done <em>to</em> people, not <em>with</em> them. I believe in involving the
+                people doing the work — listening to their constraints, insights, and ideas — and co-creating solutions that
+                are sustainable in real life.
+              </p>
+              <p class="philosophy" style="margin-top:0.4rem;">
+                Oftentimes, we focus on numbers, but we forget the people working in the trenches. No matter how powerful
+                your idea is, if the people affected are not on board, it becomes useless.
+                <small>This applies to every dashboard, SOP, or process I build.</small>
+              </p>
+              <div class="list-chips" style="margin-top:0.8rem;">
+                <span class="chip">Respect for people</span>
+                <span class="chip">Listen before changing</span>
+                <span class="chip">Co-create solutions</span>
+                <span class="chip">Simple, usable tools</span>
+                <span class="chip">Continuous learning (EMBA & analytics)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills / Strengths -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Strengths</div>
+            <h2 class="section-title">How I create meaningful, people-centered improvements</h2>
+            <p class="section-subtitle">
+              These are the skills and principles I bring to process, change, and daily operations.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill">
+              <h4>Seeing the system, not just the symptom</h4>
+              <p>I look beyond isolated problems to understand the full workflow — people, tools, constraints, and expectations.</p>
+            </div>
+            <div class="skill">
+              <h4>Turning chaos into structure</h4>
+              <p>I design clear trackers, dashboards, and SOPs that make it easier for teams to know what to do and why it matters.</p>
+            </div>
+            <div class="skill">
+              <h4>Listening to the people in the trenches</h4>
+              <p>I actively involve associates and frontline staff when designing changes, so solutions are realistic and respectful.</p>
+            </div>
+            <div class="skill">
+              <h4>Building practical tools (Excel, macros, HTML)</h4>
+              <p>I build simple-but-effective tools — spreadsheets, macros, HTML dashboards — that fit into existing workflows.</p>
+            </div>
+            <div class="skill">
+              <h4>Data-informed, not data-obsessed</h4>
+              <p>With my EMBA and Data Analytics learning, I use data to guide decisions while never forgetting the human context.</p>
+            </div>
+            <div class="skill">
+              <h4>Training & change support</h4>
+              <p>I don’t just design new processes — I explain them, document them, and support people through the transition.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects / Portfolio & Upload -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Improvements & projects</div>
+            <h2 class="section-title">Examples of people-centered process improvements</h2>
+            <p class="section-subtitle">
+              A glimpse into how I use tools, structure, and empathy to improve operations, decision-making, and daily work.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+  <!-- Project 1: CPT Screen -->
+  <article class="project">
+    <div class="project-label">Operational visibility · Associate empowerment</div>
+    <h3 class="project-title">CPT Screen – clear goals for associates, not mindless sorting</h3>
+    <p class="project-desc">
+      Built a live CPT Screen that gives associates real-time visibility of lanes, remaining volume, and CPT targets,
+      so they aren’t just “mindlessly sorting and scanning” but working with clear goals. With one shared view, the team
+      understands what matters most right now, where to focus, and why. This reduced confusion on the shop floor and made
+      the shift feel more purposeful and coordinated for everyone.
+    </p>
+    <div class="project-meta">
+      <div class="project-tags">
+        <span class="project-tag">Shop floor visibility</span>
+        <span class="project-tag">HTML tool</span>
+        <span class="project-tag">People-centered design</span>
+      </div>
+      <span>Data + people clarity</span>
+    </div>
+  </article>
+
+  <!-- Project 2: Adhoc Calculator -->
+  <article class="project">
+    <div class="project-label">Capacity planning · Decision support</div>
+    <h3 class="project-title">Adhoc Calculator – deciding if and when an adhoc truck is needed</h3>
+    <p class="project-desc">
+      Developed an Adhoc Calculator that uses real logic (projected leftover volume, processing rates, CPT times, and site
+      opening hours) to show whether an adhoc truck is needed and when it should be scheduled. Instead of relying on gut
+      feeling, leaders can see a clear recommendation and planned arrival time. This reduced last-minute panic, helped
+      protect downstream promises, and made decisions easier to explain to the team.
+    </p>
+    <div class="project-meta">
+      <div class="project-tags">
+        <span class="project-tag">Automation</span>
+        <span class="project-tag">Forecasting</span>
+        <span class="project-tag">Operational logic</span>
+      </div>
+      <span>Smarter truck planning</span>
+    </div>
+  </article>
+
+  <!-- Project 3: OB Data Cleaning Macros & Reporting Formulas -->
+  <article class="project">
+    <div class="project-label">Automation · Reporting simplification</div>
+    <h3 class="project-title">OB Data Cleaning Macros &amp; Reporting Formulas – reducing complexity for myself and for leaders</h3>
+    <p class="project-desc">
+      Created a personal macro tool that cleans and restructures outbound SSP Excel exports so I can compute faster and avoid
+      repeating the same manual steps every day. I genuinely enjoy simplifying things for myself — and that mindset led to Quip
+      formulas we built for managers to automate reporting, calculate performance, and reduce errors. These small improvements
+      save time, lower frustration, and make daily reporting clearer for everyone.
+    </p>
+    <div class="project-meta">
+      <div class="project-tags">
+        <span class="project-tag">Excel macros</span>
+        <span class="project-tag">Quip formulas</span>
+        <span class="project-tag">Self-improvement</span>
+        <span class="project-tag">Reporting automation</span>
+      </div>
+      <span>Less manual work</span>
+    </div>
+  </article>
+
+  <!-- Project 4: Role Rotation & Skills Matrix -->
+  <article class="project">
+    <div class="project-label">Fairness · Workload balance</div>
+    <h3 class="project-title">Role Rotation &amp; Skills Matrix – tailored fairness for my team</h3>
+    <p class="project-desc">
+      Built a role rotation and skills matrix tool tailored to the real needs, strengths, and training levels of my team — far
+      more practical than our official shift-planning software. It fairly distributes critical roles, avoids overloading the
+      same people, and makes development opportunities more visible. Associates can see how and why roles are assigned, which
+      increased trust, engagement, and the feeling that decisions are fair.
+    </p>
+    <div class="project-meta">
+      <div class="project-tags">
+        <span class="project-tag">HTML tool</span>
+        <span class="project-tag">Skills-based planning</span>
+        <span class="project-tag">Fair rotation</span>
+      </div>
+      <span>More balanced days</span>
+    </div>
+  </article>
+
+  <!-- Project 5: Project PAGLAUM -->
+  <article class="project">
+    <div class="project-label">Community impact · Youth empowerment</div>
+    <h3 class="project-title">Project PAGLAUM – building skills and hope for out-of-school youth (in progress)</h3>
+    <p class="project-desc">
+      Project PAGLAUM is an ongoing initiative I started to support out-of-school youth in my hometown with English communication,
+      basic computer skills, and mentoring. The project is still in development and not officially launched yet, but the structure,
+      volunteers, and learning paths are already taking shape. The goal is to give young people not just skills, but confidence,
+      options, and a sense of hope.
+    </p>
+    <div class="project-meta">
+      <div class="project-tags">
+        <span class="project-tag">Training design</span>
+        <span class="project-tag">Community project</span>
+        <span class="project-tag">In progress</span>
+      </div>
+      <span>People-first change</span>
+    </div>
+  </article>
+
+  <!-- Project 6: Capstone Project -->
+  <article class="project">
+    <div class="project-label">Employee engagement · Process improvement</div>
+    <h3 class="project-title">Capstone Project – designing a fair, people-centered evaluation &amp; engagement system</h3>
+    <p class="project-desc">
+      My Capstone Project focuses on building a more structured, fair, and people-centered system for associate evaluation and
+      engagement. Based on surveys, manager input, and organizational behavior research, it aims to make expectations clearer,
+      support better coaching conversations, and identify growth potential without dehumanizing people into just numbers. The vision
+      is an evaluation system that improves performance and experience at the same time.
+    </p>
+    <div class="project-meta">
+      <div class="project-tags">
+        <span class="project-tag">EMBA project</span>
+        <span class="project-tag">People-first improvement</span>
+        <span class="project-tag">Organizational clarity</span>
+      </div>
+      <span>Better systems for people</span>
+    </div>
+  </article>
+</div>
+
+
+          <!-- Projects hub / upload area -->
+          <div class="projects-upload">
+            <h3>Improvement portfolio hub – your tools, dashboards & research</h3>
+            <p>
+              Use this area to keep track of your work: Excel sheets, macros, HTML tools, EMBA/Valar projects, research,
+              and training materials. When you select files below, they appear in a list for you (ideal for demos or
+              personal organization). For sharing with others, link this hub to cloud folders later.
+            </p>
+
+            <label class="upload-area">
+              <input type="file" id="fileInput" multiple />
+              <span>📂 Click to select your project files</span>
+              <small>(Excel, dashboards, PDFs, docs, etc.)</small>
+            </label>
+
+            <ul class="file-list" id="fileList">
+              <!-- Dynamically filled by JavaScript -->
+            </ul>
+
+            <p style="font-size:0.78rem; color:var(--text-muted); margin-top:0.6rem;">
+              Tip: organize your projects into folders (e.g., “Dashboards & Macros”, “Training & Change”, “EMBA & Analytics”)
+              in Google Drive or GitHub, and link them from each project card for a professional portfolio experience.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials / Feedback -->
+      <section id="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Feedback</div>
+            <h2 class="section-title">What people appreciate about my approach</h2>
+            <p class="section-subtitle">
+              Representative examples of the kind of feedback I’ve received from managers and colleagues.
+            </p>
+          </div>
+
+          <div class="testimonials">
+            <div class="card">
+              <p class="quote">
+                Frances doesn’t just suggest improvements — she thinks about how they will affect the team.
+                She asks for input, listens carefully, and makes sure changes feel workable for the people doing the job.
+              </p>
+              <p class="quote-author">— Manager</p>
+            </div>
+
+            <div class="card">
+              <p class="quote">
+                She explains new processes in a clear, calm way and always checks how we feel about them.
+                You can tell she cares about both the numbers and the people behind them.
+              </p>
+              <p class="quote-author">— Colleague</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Experience</div>
+            <h2 class="section-title">My journey into process improvement & people-first change</h2>
+            <p class="section-subtitle">
+              From frontline operations to training and an EMBA, each step has shaped how I see systems,
+              people, and the kind of improvements that really work.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Operations & frontline experience</div>
+                <div class="timeline-meta">Understanding daily realities</div>
+                <div class="timeline-desc">
+                  Gained hands-on experience in busy operational environments, coordinating teams and seeing firsthand
+                  what helps or hurts when processes and tools don’t match the reality of the floor.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Trainer & onboarding lead</div>
+                <div class="timeline-meta">Explaining change · Building confidence</div>
+                <div class="timeline-desc">
+                  Designed and delivered training, created step-by-step guides, and helped new hires and associates feel
+                  safe, supported, and ready to perform in new or complex processes.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Process improvement & tools</div>
+                <div class="timeline-meta">Dashboards · Macros · Workflows</div>
+                <div class="timeline-desc">
+                  Built dashboards, evaluation tools, and automations that reduced friction, improved visibility, and helped
+                  teams make better decisions — always with the human impact in mind.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Executive MBA & Data Analytics learner</div>
+                <div class="timeline-meta">Strategic thinking · Data-informed improvements</div>
+                <div class="timeline-desc">
+                  Studying leadership, strategy, and analytics to deepen my understanding of how improvements connect to
+                  business outcomes — while staying rooted in my belief that change must also feel right for the people living it.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-kicker">Contact</div>
+            <h2 class="section-title">Let’s create better processes — with people in mind</h2>
+            <p class="section-subtitle">
+              If you’re looking for someone who can improve processes, build practical tools, and keep the people
+              in the trenches at the center of change, I’d be happy to connect.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <p>
+                <strong>How I can help:</strong> I’m open to roles and projects focused on process improvement, operations,
+                and people-centered change — from dashboards and workflows to training and change support.
+              </p>
+              <ul class="contact-list">
+                <li>
+                  <span>Preferred contact:</span><br />
+                  <a href="mailto:bfranceslouise@yahoo.com" class="contact-email">
+                    bfranceslouise@yahoo.com
+                  </a>
+                </li>
+                <li>
+                  <span>Location:</span><br />
+                  <span>Based in Germany · Open to remote & hybrid</span>
+                </li>
+                <li>
+                  <span>Capabilities:</span><br />
+                  <span>Process improvement, training, dashboards, EMBA & Data Analytics</span>
+                </li>
+              </ul>
+              <p class="contact-note">
+                You can also add links here to your LinkedIn, CV, and project folders so people can explore your work in more detail.
+              </p>
+            </div>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('This is a static site — use the email link on the left to contact Frances directly.');">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Tell me a bit about your process or change challenge..."></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">
+                Send message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Frances Louise Joseph · People-first process improvement.</span>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <button class="to-top" id="toTopBtn" aria-label="Scroll to top">
+      ↑
+    </button>
+  </div>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+    // Scroll to top button
+    const toTopBtn = document.getElementById('toTopBtn');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        toTopBtn.classList.add('show');
+      } else {
+        toTopBtn.classList.remove('show');
+      }
+    });
+    toTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Projects hub - file list
+    const fileInput = document.getElementById('fileInput');
+    const fileList = document.getElementById('fileList');
+
+    if (fileInput && fileList) {
+      fileInput.addEventListener('change', () => {
+        fileList.innerHTML = "";
+        const files = Array.from(fileInput.files || []);
+        if (!files.length) return;
+
+        files.forEach(file => {
+          const li = document.createElement('li');
+
+          const dot = document.createElement('span');
+          dot.className = 'file-dot';
+
+          const nameSpan = document.createElement('span');
+          nameSpan.textContent = file.name;
+
+          const sizeSpan = document.createElement('span');
+          sizeSpan.className = 'file-size';
+          const sizeKB = file.size ? Math.round(file.size / 1024) : 0;
+          sizeSpan.textContent = `· ${sizeKB} KB`;
+
+          li.appendChild(dot);
+          li.appendChild(nameSpan);
+          li.appendChild(sizeSpan);
+
+          fileList.appendChild(li);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
